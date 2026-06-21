@@ -1,0 +1,20 @@
+# Web框架
+fastapi>=0.104.0,<0.105.0
+uvicorn[standard]>=0.24.0,<0.25.0
+
+# 异步HTTP客户端
+aiohttp>=3.9.0,<4.0.0
+
+# 异步SQLite驱动
+aiosqlite>=0.19.0,<0.20.0
+
+# 数据验证
+pydantic>=2.5.0,<3.0.0
+
+# 测试
+pytest>=7.4.0,<8.0.0
+pytest-asyncio>=0.21.0,<0.22.0
+httpx>=0.25.0,<0.26.0
+
+# 开发工具
+python-dotenv>=1.0.0,<2.0.0

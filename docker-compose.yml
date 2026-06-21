@@ -1,0 +1,42 @@
+services:
+  app:
+    build: .
+    ports:
+      - "80:80"
+    volumes:
+      # 持久化数据
+      - ./data/db:/app/data/db
+      - ./data/cache:/app/data/cache
+    environment:
+      - TZ=Asia/Shanghai
+    restart: unless-stopped
+
+  # 开发模式 - 仅后端
+  backend:
+    build:
+      context: .
+      target: backend
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./app:/app/app:ro
+      - ./data/db:/app/data/db
+      - ./data/cache:/app/data/cache
+    environment:
+      - TZ=Asia/Shanghai
+    profiles:
+      - dev
+
+  # 开发模式 - 仅前端
+  frontend:
+    image: node:18-alpine
+    working_dir: /web
+    volumes:
+      - ./web:/web
+    ports:
+      - "5173:5173"
+    command: sh -c "npm install && npm run dev -- --host"
+    environment:
+      - TZ=Asia/Shanghai
+    profiles:
+      - dev

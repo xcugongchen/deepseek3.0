@@ -1,0 +1,65 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.tox/
+
+# 虚拟环境
+venv/
+env/
+.venv/
+ENV/
+
+# ===== Node / 前端 =====
+node_modules/
+web/node_modules/
+# Vite 依赖预构建产物
+web/node_modules/.vite/deps_temp_*/
+# 前端构建产物（如需保留 dist 可注释掉下一行）
+web/dist/
+
+# ===== 运行时数据（敏感/可重建，不纳入版本控制）=====
+data/cache/
+data/*.db
+data/*.db-journal
+data/*.db-wal
+data/*.db-shm
+# 种子文件含真实持仓，可选保留；如需保密则取消注释
+# data/seed.json
+
+# ===== 日志与进程文件 =====
+logs/
+.pids/
+
+# ===== 环境变量 =====
+.env
+.env.local
+.env.*.local
+
+# ===== 编辑器 / 系统 =====
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== 标记文件 =====
+.deps_installed
+
+# ===== AI Agent 工具配置（个人开发环境，非项目本身）=====
+.claude/
+run-agents.sh

@@ -1,0 +1,16 @@
+{
+  "_comment": "初始持仓种子文件。首次启动时若 holdings 表为空，则导入本文件。shares/cost_nav/total_cost 需登录后在「持仓管理」页面填写真实数据。新增/删除持仓请直接在界面操作，或编辑本文件后删除 data/portfolio.db 重新初始化。",
+  "holdings": [
+    { "code": "017828", "name": "富国时代A",   "type": "fund",  "category": "股票型", "color": "#FF1744", "shares": 0, "cost_nav": 0, "total_cost": 0 },
+    { "code": "021749", "name": "创业板成长A", "type": "fund",  "category": "股票型", "color": "#FF5252", "shares": 0, "cost_nav": 0, "total_cost": 0 },
+    { "code": "017847", "name": "广发均衡A",   "type": "fund",  "category": "混合型", "color": "#FF8A80", "shares": 0, "cost_nav": 0, "total_cost": 0 },
+    { "code": "019876", "name": "中证1000C",   "type": "fund",  "category": "指数型", "color": "#2979FF", "shares": 0, "cost_nav": 0, "total_cost": 0 },
+    { "code": "217022", "name": "招商产业债", "type": "fund",  "category": "债券型", "color": "#00E676", "shares": 0, "cost_nav": 0, "total_cost": 0 },
+    { "code": "004475", "name": "长城短债C",   "type": "fund",  "category": "债券型", "color": "#D500F9", "shares": 0, "cost_nav": 0, "total_cost": 0 },
+    { "code": "007195", "name": "华泰富利A",   "type": "fund",  "category": "混合型", "color": "#6DFFB8", "shares": 0, "cost_nav": 0, "total_cost": 0 },
+    { "code": "007467", "name": "红利低波C",   "type": "fund",  "category": "指数型", "color": "#FF3D00", "shares": 0, "cost_nav": 0, "total_cost": 0 },
+    { "code": "601899", "name": "紫金矿业",   "type": "stock", "category": "矿业",   "color": "#FFD600", "shares": 0, "cost_nav": 0, "total_cost": 0 },
+    { "code": "920128", "name": "胜业电气",   "type": "stock", "category": "电气",   "color": "#00BCD4", "shares": 0, "cost_nav": 0, "total_cost": 0 },
+    { "code": "002358", "name": "森源电气",   "type": "stock", "category": "电气",   "color": "#FF9100", "shares": 0, "cost_nav": 0, "total_cost": 0 }
+  ]
+}
